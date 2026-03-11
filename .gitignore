@@ -1,0 +1,47 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test images (don't commit user's photos)
+test_photos/
+sample_images/
+
+# Reports
+*.json
+*.csv
+!example_report.json
+
+# Duplicate folders
+duplicates/
+removed_duplicates/
